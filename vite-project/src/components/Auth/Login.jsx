@@ -7,8 +7,8 @@ const Login = () => {
     e.preventDefault();
     console.log("Your email is: ", email);
     console.log("Your password is: ", password);
-    email = "";
-    password = "";
+    setEmail("");
+    setPassword("");
   };
   return (
     <div className="flex items-center justify-center h-screen w-screen">
@@ -39,7 +39,7 @@ const Login = () => {
             type="password"
             placeholder="Enter your password"
           />
-          <button className="bg-emerald-600 mt-3 border-none  rounded-full px-4 py-3   text-xlplaceholder:text-white">
+          <button className="bg-emerald-600 mt-3 border-none  rounded-full px-4 py-3   text-xl placeholder:text-white">
             Log In
           </button>
         </form>
